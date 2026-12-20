@@ -11,13 +11,16 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  NODE_VERSION: lts/*
+  # Pinned, along with `runs-on: ubuntu-24.04` below. Floating versions broke
+  # CI on their own: Node 25+ has a global localStorage that hides jsdom's
+  # in Vitest, and Playwright 1.60 cannot install browsers on Ubuntu 26.04.
+  NODE_VERSION: 24
   PNPM_VERSION: 10
 
 jobs:
   lint:
     name: Lint, format & typecheck
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -34,7 +37,7 @@ jobs:
 
   unit:
     name: Unit tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -55,7 +58,7 @@ jobs:
 
   build:
     name: Build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -92,7 +95,7 @@ jobs:
   e2e:
     name: E2E + a11y (${{ matrix.project }})
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     strategy:
       # One engine failing should not hide the others' results.
@@ -165,7 +168,7 @@ jobs:
     name: E2E + a11y (Playwright)
     needs: e2e
     if: always()
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Require every browser project to have passed
         if: needs.e2e.result != 'success'
@@ -177,7 +180,7 @@ jobs:
   lighthouse:
     name: Lighthouse
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     permissions:
       contents: read
