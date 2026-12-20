@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.2](https://github.com/axda-studio/axda-studio-portfolio/compare/v0.6.1...v0.6.2) (2026-12-20)
+
+
+### Bug Fixes
+
+* **i18n:** correct French translations and update FAQ roles ([#25](https://github.com/axda-studio/axda-studio-portfolio/issues/25)) ([0d9507f](https://github.com/axda-studio/axda-studio-portfolio/commit/0d9507fe91f76627d51d40556bffc92c99fc6d18))
+
 ## [0.6.1](https://github.com/axda-studio/axda-studio-portfolio/compare/v0.6.0...v0.6.1) (2026-08-08)
 
 
