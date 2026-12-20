@@ -7,17 +7,17 @@ export default {
       engineer: "Ingénieur",
     },
     paragraph1:
-      "Je suis Frontend Developer avec cinq ans+ dédiés à construire des expériences numériques qui privilégient la performance, la scalabilité et l’excellence visuelle.",
+      "Développeur frontend depuis plus de cinq ans, je conçois des expériences numériques qui privilégient la performance, la scalabilité et l’excellence visuelle.",
     paragraph2: {
       template:
-        "Mon parcours m’a emmené à travers les frontières, à travailler dans des hubs tech dynamiques comme {city1} et {city2}, où j’ai affûté mes compétences et embrassé des perspectives diverses. J’ai collaboré sur des projets touchant le SaaS, l’e-commerce et la media tech, en construisant des produits qui grandissent et créent de l’impact.",
+        "Mon parcours m’a mené au-delà des frontières, dans des hubs tech dynamiques comme {city1} et {city2}, où j’ai affiné mes compétences et me suis ouvert à d’autres perspectives. J’ai collaboré sur des projets touchant le SaaS, l’e-commerce et la media tech, en construisant des produits qui évoluent et ont un réel impact.",
       city1: "Dublin",
       city2: "Amsterdam",
     },
     paragraph3: {
       template:
-        "Je m’intéresse aux choses ennuyeuses — types, tests, accessibilité, budgets de performance, analytics dès le premier jour — parce que c’est ce qui fait que le beau {emphasis} vraiment.",
-      emphasis: "dure",
+        "Je m’intéresse aux choses ennuyeuses — types, tests, accessibilité, budgets de performance, analytics dès le premier jour — parce que c’est ce qui permet au beau de vraiment {emphasis}.",
+      emphasis: "durer",
     },
     paragraph4:
       "Au-delà du développement, je m’appuie sur une expertise précieuse en Psychologie, Marketing et Design, ce qui me permet d’aborder les projets de manière holistique et de livrer des solutions qui résonnent vraiment.",
@@ -48,8 +48,8 @@ export default {
     },
     signature: {
       firstName: "Alyx",
-      lastName: "Darenne",
-      role: "Frontend Developer",
+      lastName: "DARENNE",
+      role: "Développeur Frontend",
       available: "Disponible",
     },
   },

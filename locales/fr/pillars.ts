@@ -10,13 +10,13 @@ export default {
     },
     2: {
       label: "Ingénierie",
-      title: { template: "{emphasis} & résilient", emphasis: "Robuste" },
+      title: { template: "{emphasis} & résiliente", emphasis: "Robuste" },
       description:
-        "TypeScript strict, 100 % de couverture de tests (unit + e2e), état soigné, releases sans bug.",
+        "TypeScript strict, 100 % de couverture de tests (unit + e2e), gestion d’état réfléchie, releases sans bug.",
     },
     3: {
       label: "Impact",
-      title: { template: "Sens {emphasis}", emphasis: "produit" },
+      title: { template: "Sens du {emphasis}", emphasis: "business" },
       description:
         "SEO, Core Web Vitals, accessibilité, i18n et analytics livrés dès le premier jour — pour que la croissance ait de la donnée à mâcher.",
     },

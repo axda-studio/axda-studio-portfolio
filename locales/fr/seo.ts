@@ -26,6 +26,6 @@ export default {
   ogAlt: "Axda Studio — Alyx Darenne, développeur frontend (Web & Mobile).",
   ogRole: "Développeur Frontend",
   ogSkills: "Web & Mobile",
-  ogHeadline: "Esthétique UI, pensée pour durer.",
-  ogTagline: "Pixels with a backbone.",
+  ogHeadline: "Beautiful UI, built to last.",
+  ogTagline: "Des pixels qui ont du caractère.",
 } as const

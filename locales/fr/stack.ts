@@ -22,7 +22,7 @@ export default {
       label: "SOCLE",
       title: "React + TypeScript",
       description: {
-        template: "Mode strict, frontières zod, pas de {code}.",
+        template: "Mode strict, validation zod aux frontières, pas de {code}.",
         code: "any",
       },
     },
