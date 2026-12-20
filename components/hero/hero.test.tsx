@@ -66,6 +66,21 @@ describe("Hero", () => {
     }
   })
 
+  test("marks the heading with the headline language when provided", () => {
+    render(<Hero {...baseProps} title={{ ...baseProps.title, lang: "en" }} />)
+    expect(screen.getByRole("heading", { level: 1 })).toHaveAttribute(
+      "lang",
+      "en"
+    )
+  })
+
+  test("leaves the heading language to the page when none is provided", () => {
+    render(<Hero {...baseProps} />)
+    expect(screen.getByRole("heading", { level: 1 })).not.toHaveAttribute(
+      "lang"
+    )
+  })
+
   test("renders a caret next to the emphasis while it is being typed", () => {
     vi.useFakeTimers()
     try {

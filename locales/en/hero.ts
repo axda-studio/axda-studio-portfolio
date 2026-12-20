@@ -8,6 +8,9 @@ export default {
     skills: "Web & Mobile",
   },
   title: {
+    // Language the headline is written in. A locale may keep the English
+    // headline as a brand signature; set this to "en" there.
+    lang: "en",
     headline: {
       prefix: "Beautiful",
       emphasis: "UI",

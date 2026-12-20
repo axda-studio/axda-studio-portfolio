@@ -11,6 +11,8 @@ interface HeroProps {
     skills: string
   }
   title: {
+    /** BCP 47 language of the headline, when it differs from the page's. */
+    lang?: string
     headline: {
       prefix: string
       emphasis: string
@@ -123,7 +125,10 @@ export const Hero = ({
           <span>{tagline.skills}</span>
         </motion.p>
 
-        <h1 className="relative z-10 my-auto text-[clamp(2.75rem,12vw,11rem)] leading-[0.85] font-black tracking-[-0.03em]">
+        <h1
+          lang={title.lang}
+          className="relative z-10 my-auto text-[clamp(2.75rem,12vw,11rem)] leading-[0.85] font-black tracking-[-0.03em]"
+        >
           <span className="block">
             {prefixShown}
             {inPrefix && <Caret />}

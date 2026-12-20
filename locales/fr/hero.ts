@@ -8,11 +8,14 @@ export default {
     skills: "Web & Mobile",
   },
   title: {
+    // Kept in English on purpose: the headline is the brand signature.
+    // `lang` tells screen readers to pronounce it as English.
+    lang: "en",
     headline: {
-      prefix: "Esthétique",
+      prefix: "Beautiful",
       emphasis: "UI",
     },
-    tail: "pensée pour durer.",
+    tail: "built to last.",
   },
   subtitle: {
     prefix: "Interfaces taillées pour la résilience, optimisées pour",

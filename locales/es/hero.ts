@@ -8,6 +8,7 @@ export default {
     skills: "Web & Mobile",
   },
   title: {
+    lang: "es",
     headline: {
       prefix: "Hermosa",
       emphasis: "UI",
