@@ -13,7 +13,8 @@ const AXE_TAGS = [
 
 const HEADINGS = {
   en: /this page\s+slipped away\./i,
-  fr: /cette page\s+s'est envolée\./i,
+  // Accept the typographic apostrophe the copy uses, and the ASCII one.
+  fr: /cette page\s+s['’]est envolée\./i,
 } as const
 
 test.describe("Not found", () => {

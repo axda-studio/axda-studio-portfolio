@@ -54,6 +54,14 @@ test.describe("Accessibility (axe)", () => {
           }
           return true
         })
+        // Same for the cookie banner: it fades in on first visit, and WebKit
+        // can be caught mid-fade, scoring blended colours as low contrast.
+        await page.waitForFunction(() => {
+          const banner = document.querySelector<HTMLElement>(
+            '[data-testid="cookie-consent"]'
+          )
+          return !banner || window.getComputedStyle(banner).opacity === "1"
+        })
 
         const results = await new AxeBuilder({ page })
           .withTags([...AXE_TAGS])
