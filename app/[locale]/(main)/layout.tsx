@@ -32,6 +32,7 @@ export default async function MainLayout({
             skills: t("tagline.skills"),
           }}
           title={{
+            lang: t("title.lang"),
             headline: {
               prefix: t("title.headline.prefix"),
               emphasis: t("title.headline.emphasis"),

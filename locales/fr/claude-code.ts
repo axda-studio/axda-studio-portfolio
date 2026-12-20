@@ -9,8 +9,8 @@ export default {
     },
     description: {
       template:
-        "Claude Code, c’est un coéquipier quotidien — jamais un raccourci. Je le pilote spec-first et orchestré par agents, puis je tiens chaque change au {emphasis} qu’aurait toute PR humaine. Les semaines s’écrasent en jours ; la barre de qualité ne bouge pas.",
-      emphasis: "même TypeScript, mêmes tests et même review",
+        "Claude Code, c’est un coéquipier quotidien — jamais un raccourci. Je le pilote spec-first et orchestré par agents, puis je soumets chaque modification {emphasis} que n’importe quelle PR humaine. Des semaines deviennent des jours ; la barre de qualité ne bouge pas.",
+      emphasis: "aux mêmes exigences de TypeScript, de tests et de review",
     },
     stepsLabel: "La boucle",
     steps: {

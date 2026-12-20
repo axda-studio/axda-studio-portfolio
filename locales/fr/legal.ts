@@ -42,7 +42,7 @@ export default {
       analytics: {
         term: "Mesure d’audience et suivi des erreurs",
         description:
-          "Compter les visites, voir quelles sections sont lues, revoir des enregistrements de navigation pour repérer ce qui bloque, et repérer les erreurs JavaScript sur de vrais appareils. Soumis à consentement, et désactivé tant que vous n’acceptez pas.",
+          "Compter les visites, voir quelles sections sont lues, revoir des enregistrements de navigation pour repérer ce qui bloque, et détecter les erreurs JavaScript sur de vrais appareils. Soumis à consentement, et désactivé tant que vous n’acceptez pas.",
       },
       contact: {
         term: "Vous répondre",
@@ -135,6 +135,6 @@ export default {
   },
   changes: {
     title: "Modifications",
-    body: "Si cette notice évolue d’une manière qui touche à ce que vous avez accepté, l’enregistrement de consentement est invalidé et le bandeau redemande, plutôt que de considérer votre réponse précédente comme toujours valable.",
+    body: "Si ces mentions évoluent d’une manière qui touche à ce que vous avez accepté, l’enregistrement de consentement est invalidé et le bandeau redemande, plutôt que de considérer votre réponse précédente comme toujours valable.",
   },
 } as const

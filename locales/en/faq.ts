@@ -5,7 +5,7 @@ export default {
     1: {
       question: "What kind of roles are you open to?",
       answer:
-        "Senior frontend / staff frontend, remote (EU timezones), or focused freelance engagements (4–12 weeks). I’m not currently looking for full-stack or backend-heavy roles.",
+        "Senior frontend roles, either as a permanent full-time hire or as a focused freelance engagement (4–12 weeks). Remote, on EU timezones.",
     },
     2: {
       question: "Do you build mobile apps too?",

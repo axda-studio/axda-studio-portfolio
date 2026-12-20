@@ -5,7 +5,7 @@ export default {
     1: {
       question: "Quels types de postes vous intéressent ?",
       answer:
-        "Senior frontend / staff frontend, en remote (fuseaux EU), ou missions freelance ciblées (4–12 semaines). Je ne cherche pas de poste full-stack ou orienté backend en ce moment.",
+        "Des postes de développeur frontend senior, en CDI comme en mission freelance ciblée (4 à 12 semaines). En télétravail, sur les fuseaux horaires européens.",
     },
     2: {
       question: "Vous faites aussi du mobile ?",
@@ -15,12 +15,12 @@ export default {
     3: {
       question: "Pourquoi 100 % de couverture de tests ?",
       answer:
-        "C’est une fonction de forçage — pas le but. Viser 100 % avec Vitest + Playwright fait remonter les décisions de design tôt, attrape les régressions en CI, et garde les refactors peu coûteux. Le chiffre lui-même est moins intéressant que la discipline derrière.",
+        "C’est un levier de discipline — pas une fin en soi. Viser 100 % avec Vitest + Playwright fait remonter les décisions de design tôt, attrape les régressions en CI, et garde les refactors peu coûteux. Le chiffre lui-même est moins intéressant que la discipline derrière.",
     },
     4: {
       question: "Comment gérez-vous l’analytics et le SEO ?",
       answer:
-        "PostHog dès le premier jour — page views, événements custom, funnels, A/B tests quand c’est pertinent. Le SEO est intégré : HTML sémantique, données structurées, sitemap/robots, OG/Twitter cards, rendu edge pour les routes sensibles à Lighthouse.",
+        "PostHog dès le premier jour — pages vues, événements custom, funnels, A/B tests quand c’est pertinent. Le SEO est intégré : HTML sémantique, données structurées, sitemap/robots, OG/Twitter cards, rendu edge pour les routes sensibles à Lighthouse.",
     },
     5: {
       question: "Votre position sur le coding assisté par IA ?",
